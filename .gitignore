@@ -1,0 +1,15 @@
+# Cartelle che Unreal rigenera da solo: non vanno salvate
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# File di Visual Studio e Rider (se un giorno usi C++)
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
